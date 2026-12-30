@@ -1,0 +1,48 @@
+@media (max-width: 1200px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .charts-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    transform: translateX(100%);
+  }
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+  .sidebar-backdrop.show {
+    display: block;
+  }
+  .main-wrapper {
+    margin-right: 0 !important;
+  }
+  .mobile-only {
+    display: inline-grid;
+  }
+  .sidebar-toggle {
+    display: none;
+  }
+  .search-box {
+    display: none;
+  }
+  .profile-info {
+    display: none;
+  }
+  .week-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .calendar-grid-month {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .main-content { padding: 14px; }
+  .app-header { padding: 0 12px; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .week-grid { grid-template-columns: 1fr; }
+  .calendar-grid-month { grid-template-columns: 1fr; }
+  .role-switcher select { max-width: 110px; }
+}

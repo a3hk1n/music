@@ -1,0 +1,94 @@
+.calendar-grid-month {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.calendar-weekday {
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+}
+
+.calendar-day-cell {
+  min-height: 112px;
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.calendar-day-cell:hover {
+  border-color: rgba(185, 154, 104, 0.4);
+}
+
+.calendar-day-cell.today {
+  border-color: var(--accent);
+  background: rgba(185, 154, 104, 0.06);
+}
+
+.calendar-day-cell.other-month {
+  opacity: 0.4;
+}
+
+.calendar-day-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calendar-event-chip {
+  padding: 4px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  line-height: 1.35;
+  cursor: pointer;
+  border-right: 3px solid var(--accent);
+  background: var(--card);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendar-event-chip.Completed { border-right-color: var(--success); }
+.calendar-event-chip.CancelledWithMakeup,
+.calendar-event-chip.CancelledForfeited { border-right-color: var(--danger); opacity: 0.85; }
+.calendar-event-chip.Rescheduled { border-right-color: var(--info); opacity: 0.75; }
+.calendar-event-chip.Pending { border-right-color: var(--warning); }
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.week-col {
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 10px;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.week-col-header {
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 8px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+}

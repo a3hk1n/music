@@ -1,0 +1,48 @@
+:root {
+  /* Oshida Academy — Modern Luxury Dark Theme
+     Deep Charcoal / Obsidian + Champagne Gold + Velvet Burgundy accents
+  */
+  --bg: #0D0E12;
+  --surface: #15171E;
+  --card: #1C1F28;
+  --card-hover: #242834;
+  --border: #2D3240;
+  --border-subtle: rgba(212, 175, 55, 0.14);
+
+  /* Champagne Gold Accent */
+  --accent: #D4AF37;
+  --accent-hover: #E5C158;
+  --accent-soft: rgba(212, 175, 55, 0.14);
+
+  /* Velvet Burgundy Secondary Brand Accent */
+  --burgundy: #8E243B;
+  --burgundy-soft: rgba(142, 36, 59, 0.22);
+
+  /* Status Colors */
+  --success: #4EBA8B;
+  --success-soft: rgba(78, 186, 139, 0.16);
+  --danger: #D94F6B;
+  --danger-soft: rgba(217, 79, 107, 0.18);
+  --warning: #E5A93B;
+  --warning-soft: rgba(229, 169, 59, 0.16);
+  --info: #6C9EE0;
+  --info-soft: rgba(108, 158, 224, 0.16);
+  --muted-color: #8890A4;
+
+  /* High-Contrast Typography */
+  --text: #F6F4EF;
+  --text-secondary: #C5C8D2;
+  --text-muted: #8890A4;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+
+  --sidebar-width: 264px;
+  --sidebar-collapsed: 80px;
+  --header-height: 76px;
+
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 12px 34px rgba(0, 0, 0, 0.5);
+  --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
